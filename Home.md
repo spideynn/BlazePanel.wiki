@@ -30,3 +30,6 @@ List of features:
 * Be able to set a user's rank in the admin area.
 * If you are the owner of a server, you can add other people so they can manage it as well, with changeable permissions.
 * Built in FTP Client that allows you to upload and download files to and from the server.
+
+**[COMPLETE FEATURES]**
+* None so far!
