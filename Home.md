@@ -1,5 +1,7 @@
 Welcome to the **BlazeGoat Panel** wiki!
 
+**_This is a school project, so be prepared for bad code_** :smile: 
+
 List of features:
 
 **[WIP BACKEND]**
