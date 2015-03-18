@@ -18,6 +18,7 @@ List of features:
 * Handle user changes, and save panel settings.
 * Handle FTP connections
 * Check for server updates.
+* Possibly a plugin system for adding on to the panel.
 
 **[WIP FRONTEND]**
 
@@ -32,4 +33,6 @@ List of features:
 * Built in FTP Client that allows you to upload and download files to and from the server.
 
 **[COMPLETE FEATURES]**
-* None so far!
+* User registrations
+* User Logins
+* First user setup.
