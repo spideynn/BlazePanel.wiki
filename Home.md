@@ -1,6 +1,8 @@
 Welcome to the **BlazeGoat Panel** wiki!
 :smile_cat: 
 
+# The information found here may not be accurate as BlazePanel is being rewritten.
+
 List of features:
 
 **[WIP BACKEND]**
